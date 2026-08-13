@@ -39,6 +39,11 @@ Python, FastAPI, SQLAlchemy, Alembic, Pydantic, pandas, openpyxl, PySide6, Playw
 
 Tenho familiaridade com rotinas fiscais, validacoes, conciliacoes, arquivos digitais, apuracoes, XML, DANFE, NF-e, CT-e, NFS-e, SFT e processos de escritorio/departamento fiscal. Estou usando essa vivencia para desenvolver automacoes e sistemas mais aderentes ao trabalho real.
 
+## Links
+
+- LinkedIn: https://www.linkedin.com/in/jhonatan-guimar%C3%A3es-bandeira-827497409/
+- GitHub: https://github.com/JhowBandeira
+
 ## Contato
 
 Disponivel para oportunidades em desenvolvimento Python, automacao, RPA, APIs e sistemas com foco operacional/fiscal.
